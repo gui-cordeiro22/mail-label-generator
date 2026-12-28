@@ -76,7 +76,7 @@ export const MailLabelLayout: FunctionComponent<MailLabelProps> = ({
           <InformationLabel>{cityLabel}</InformationLabel>
 
           <InformationValue>
-            {formatAddressBuilder(customerCity, customerUf)}
+            {formatAddressBuilder(customerCity ?? "", customerUf ?? "")}
           </InformationValue>
         </InformationsWrapper>
       </ContentWrapper>

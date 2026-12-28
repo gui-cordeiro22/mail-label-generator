@@ -326,6 +326,22 @@ export const Customers: FunctionComponent = () => {
                         <Button
                           labelElement={
                             <Typography
+                              text="Gerar etiqueta"
+                              color="gray300"
+                              variant="labelMedium"
+                            />
+                          }
+                          variant="link"
+                          handleClick={(e) => {
+                            e?.stopPropagation();
+
+                            navigate(`/gerar-etiqueta/${item.id}`);
+                          }}
+                        />
+
+                        <Button
+                          labelElement={
+                            <Typography
                               text="Editar"
                               color="info300"
                               variant="labelMedium"

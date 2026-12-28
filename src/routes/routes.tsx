@@ -34,7 +34,7 @@ export const ApplicationRoutes: FunctionComponent = () => {
         />
 
         <Route
-          path="/gerar-etiqueta"
+          path="/gerar-etiqueta/:id"
           element={<RouteValidator component={GenerateLabel} />}
         />
 

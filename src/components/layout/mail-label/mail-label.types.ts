@@ -8,12 +8,12 @@ export type MailLabelData = {
   neighborhoodLabel: string;
   cityLabel: string;
 
-  customerName: string;
-  customerAddress: string;
-  customerCep: string;
-  customerNeighborhood: string;
-  customerCity: string;
-  customerUf: string;
+  customerName?: string;
+  customerAddress?: string;
+  customerCep?: string;
+  customerNeighborhood?: string;
+  customerCity?: string;
+  customerUf?: string;
 
   senderName: string;
   senderAddress: string;
