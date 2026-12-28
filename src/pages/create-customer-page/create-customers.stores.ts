@@ -57,16 +57,15 @@ export const useCreateCustomerStores = create<CreateCustomerStore>((set) => ({
     }
   },
 
-  fetchCustomerById: async (id) => {
+  fetchCustomerById: async (id?: number) => {
     try {
-      set((state) => ({
-        customerData: {
-          ...state.customerData,
-          isLoading: true,
-        },
-      }));
+      if (!id) return undefined;
 
       const response = await db.clients.get(id);
+
+      if (!response) {
+        throw new Error("Cliente não encontrado.");
+      }
 
       set({
         customerData: {
@@ -75,18 +74,10 @@ export const useCreateCustomerStores = create<CreateCustomerStore>((set) => ({
         },
       });
 
-      return true;
+      return response;
     } catch (error) {
-      toast.error(formatMessage.errors(error));
-
-      set((state) => ({
-        customerData: {
-          ...state.customerData,
-          isLoading: false,
-        },
-      }));
-
-      return false;
+      console.error(error);
+      return undefined;
     }
   },
 
