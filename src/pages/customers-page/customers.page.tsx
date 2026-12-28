@@ -148,7 +148,7 @@ export const Customers: FunctionComponent = () => {
                       <Typography
                         key={`navigation-link-${index}`}
                         text={item.label}
-                        color="black"
+                        color="gray400"
                         variant="bodyMedium"
                         handleClick={() => navigate(item.path)}
                       />
