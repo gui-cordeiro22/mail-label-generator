@@ -90,6 +90,7 @@ export const Home: FunctionComponent = () => {
                     text={item.label}
                     color="black"
                     variant="bodyMedium"
+                    handleClick={() => navigate(item.path)}
                   />
                 ))}
               />
