@@ -2,7 +2,11 @@
 import { FunctionComponent } from "react";
 
 // Styles
-import { Container, ContentWrapper } from "./mobile-header.styles";
+import {
+  Container,
+  ContentWrapper,
+  NavigationLinksCompositionsWrapper,
+} from "./mobile-header.styles";
 
 // Types
 import { MobileHeaderProps } from "./mobile-header.types";
@@ -16,9 +20,9 @@ export const MobileHeader: FunctionComponent<MobileHeaderProps> = ({
       <ContentWrapper>
         {logoElement}
 
-        <div style={{ display: "flex", flexDirection: "row", gap: 16 }}>
+        <NavigationLinksCompositionsWrapper>
           {navigationLinksCompositions}
-        </div>
+        </NavigationLinksCompositionsWrapper>
       </ContentWrapper>
     </Container>
   );
