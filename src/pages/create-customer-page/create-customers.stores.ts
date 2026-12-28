@@ -57,14 +57,9 @@ export const useCreateCustomerStores = create<CreateCustomerStore>((set) => ({
     }
   },
 
-  fetchCustomerById: async (id) => {
+  fetchCustomerById: async (id?: number) => {
     try {
-      set({
-        customerData: {
-          data: undefined,
-          isLoading: true,
-        },
-      });
+      if (!id) return undefined;
 
       const response = await db.clients.get(id);
 
@@ -79,18 +74,10 @@ export const useCreateCustomerStores = create<CreateCustomerStore>((set) => ({
         },
       });
 
-      return true;
+      return response;
     } catch (error) {
-      toast.error(formatMessage.errors(error));
-
-      set({
-        customerData: {
-          data: undefined,
-          isLoading: false,
-        },
-      });
-
-      return false;
+      console.error(error);
+      return undefined;
     }
   },
 

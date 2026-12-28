@@ -7,13 +7,17 @@ export const Container = styled.div`
     margin: 12mm;
   }
 
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: 170mm;
-  margin: 12mm auto;
-  gap: ${({ theme }) => theme.system.space["xxxxl"]};
+  display: none;
+
+  @media print {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 170mm;
+    margin: 0 auto;
+    gap: ${({ theme }) => theme.system.space["xxxxl"]};
+  }
 `;
 
 export const ContentWrapper = styled.div`

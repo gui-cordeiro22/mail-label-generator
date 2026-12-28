@@ -22,7 +22,9 @@ export type CreateCustomerStore = {
 
   clearState: () => void;
   createCustomer: (data?: CreateCustomerCustomerData) => Promise<boolean>;
-  fetchCustomerById: (id?: number) => Promise<boolean>;
+  fetchCustomerById: (
+    id?: number,
+  ) => Promise<CreateCustomerCustomerData | undefined>;
   editCustomer: (
     id: number,
     data: CreateCustomerCustomerData,

@@ -20,12 +20,6 @@ export const menuData = {
         isComingSoon: false,
         isExpandable: false,
       },
-      {
-        label: "Gerar etiqueta",
-        path: "/gerar-etiqueta",
-        isComingSoon: false,
-        isExpandable: false,
-      },
     ],
   },
 
