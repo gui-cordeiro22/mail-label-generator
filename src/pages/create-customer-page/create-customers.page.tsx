@@ -85,7 +85,6 @@ export const CreateCustomers: FunctionComponent = () => {
   const handleSaveCustomer = async (formData: CreateCustomerCustomerData) => {
     if (!isEditing) {
       await createCustomer(formData);
-      console.log(formData);
     } else {
       await editCustomer(Number(id), formData);
     }
