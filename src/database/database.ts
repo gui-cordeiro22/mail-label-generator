@@ -11,7 +11,7 @@ class Database extends Dexie {
     super("EtiquetaDB");
 
     this.version(1).stores({
-      clients: "++id, nome, cep",
+      clients: "++id, name, cep",
     });
   }
 }
